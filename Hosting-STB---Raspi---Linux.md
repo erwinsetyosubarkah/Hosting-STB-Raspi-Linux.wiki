@@ -28,6 +28,8 @@ apabila tidak anda dapat beli disini ( klik disini )
 
 sumber : https://github.com/ophub/amlogic-s9xxx-armbian/releases/tag/Armbian_jammy_save_2025.01
 
+## List Linux
+
 | Arsitektur | Board/Hardware | Link  |
 | ------------- | ------------- | ------------- |
 | a311d  | Khadas-VIM3  | [Download Firmware](https://github.com/ophub/amlogic-s9xxx-armbian/releases/download/Armbian_jammy_save_2024.11/Armbian_24.11.0_amlogic_a311d_jammy_6.1.114_server_2024.11.01.img.gz)  |
@@ -40,3 +42,8 @@ sumber : https://github.com/ophub/amlogic-s9xxx-armbian/releases/tag/Armbian_jam
 | s905w | X96-Mini, TX3-Mini | [Download Firmware](https://github.com/ophub/amlogic-s9xxx-armbian/releases/download/Armbian_jammy_save_2024.11/Armbian_24.11.0_amlogic_s905w_jammy_6.1.114_server_2024.11.01.img.gz) |
 | s905 | Beelink-Mini-MX-2G, MXQ-PRO+4K | [Download Firmware](https://github.com/ophub/amlogic-s9xxx-armbian/releases/download/Armbian_jammy_save_2025.01/Armbian_25.02.0_amlogic_s905_jammy_6.6.74_server_2025.01.31.img.gz) |
 | s905l3a | E900V22C/D | [Download Firmware](https://github.com/ophub/amlogic-s9xxx-armbian/releases/download/Armbian_jammy_save_2024.11/Armbian_24.11.0_amlogic_s905l3a_jammy_6.1.114_server_2024.11.01.img.gz) |
+
+acces melalui ssh
+ip adrress linux
+usename : root
+password: 1234

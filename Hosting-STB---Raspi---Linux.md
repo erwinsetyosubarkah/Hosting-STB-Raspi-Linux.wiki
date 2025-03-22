@@ -30,5 +30,5 @@ sumber : https://github.com/ophub/amlogic-s9xxx-armbian/releases/tag/Armbian_jam
 
 | Arsitektur | Board/Hardware | Link  |
 | ------------- | ------------- | ------------- |
-| Content Cell  | Content Cell  | Content Cell  |
+| a311d  | Khadas-VIM3  | [Content Cell](https://github.com/ophub/amlogic-s9xxx-armbian/releases/download/Armbian_jammy_save_2024.11/Armbian_24.11.0_amlogic_a311d_jammy_6.1.114_server_2024.11.01.img.gz)  |
 | Content Cell  | Content Cell  | Content Cell  |

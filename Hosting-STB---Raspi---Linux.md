@@ -28,4 +28,4 @@ apabila tidak anda dapat beli disini ( klik disini )
 
 sumber : https://github.com/ophub/amlogic-s9xxx-armbian/releases/tag/Armbian_jammy_save_2025.01
 
-[[LIST LINUX](https://www.notion.so/18b98d523a698067bf42dc7b7c98d33e?pvs=21)](https://www.notion.so/18b98d523a698067bf42dc7b7c98d33e?pvs=21)
+|Arsitektur|Board/Hardware|Link|

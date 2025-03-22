@@ -15,7 +15,7 @@ Alat dan Bahan
 - STB 
   - STB HG680P ([klik disini](https://s.shopee.co.id/5fZauLmIgz))
   - MXQ PRO 4K ([klik disini](https://shopee.co.id/Android-TV-Box-4K-5G-Smart-TV-Box-MXQ-Pro-Media-Player-8gb-128gb-Ram-New-Chipset-OS-Smart-full-hd-TV-box-i.1111492239.22286540121?sp_atk=805b4520-2946-4c4a-9d11-9555141baf39&xptdk=805b4520-2946-4c4a-9d11-9555141baf39))
-- SD CARD ([klik disini](https://s.shopee.co.id/1LQbkKm4B7))
+- SD CARD ([klik disini](https://shopee.co.id/SanDisk-SD-Card-Ultra-2TB-1TB-512GB-256GB-128GB-Kartu-Memory-Card-Hp-Micro-SD-Card-Memori-card-i.746457219.29027852663?sp_atk=0028bff8-5221-4970-adfd-fa045fe16141&xptdk=0028bff8-5221-4970-adfd-fa045fe16141))
 - CARD READER ([klik disini](https://github.com/balena-io/etcher/releases/download/v1.19.25/balenaEtcher-1.19.25.Setup.exe))
 - Rufus / Balena Etcher ([klik disini](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html))
 - putty ([klik disini](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html))

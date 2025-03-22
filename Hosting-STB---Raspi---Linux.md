@@ -12,7 +12,9 @@ Eksperiment kali ini saya ingin membuat sebuah website dengan hosting saya taruh
 
 Alat dan Bahan
 
-- STB ([klik disini](https://s.shopee.co.id/5fZauLmIgz))
+- STB 
+  - STB HG680P ([klik disini](https://s.shopee.co.id/5fZauLmIgz))
+  - MXQ PRO 4K ([klik disini](https://shopee.co.id/Android-TV-Box-4K-5G-Smart-TV-Box-MXQ-Pro-Media-Player-8gb-128gb-Ram-New-Chipset-OS-Smart-full-hd-TV-box-i.1111492239.22286540121?sp_atk=805b4520-2946-4c4a-9d11-9555141baf39&xptdk=805b4520-2946-4c4a-9d11-9555141baf39))
 - SD CARD ([klik disini](https://s.shopee.co.id/1LQbkKm4B7))
 - CARD READER ([klik disini](https://github.com/balena-io/etcher/releases/download/v1.19.25/balenaEtcher-1.19.25.Setup.exe))
 - Rufus / Balena Etcher ([klik disini](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html))

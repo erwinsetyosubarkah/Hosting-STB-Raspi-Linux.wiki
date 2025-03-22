@@ -67,3 +67,27 @@ autoskrip installasi aapanel
 URL=https://www.aapanel.com/script/install_7.0_en.sh && if [ -f /usr/bin/curl ];then curl -ksSO "$URL" ;else wget --no-check-certificate -O install_7.0_en.sh "$URL";fi;bash install_7.0_en.sh aapanel
 ```
 
+
+# Langkah-Langkah yang dilakukan ketika aapanel terinstall
+
+## sintaks untuk mengconfigurasi aapanel
+   ```
+   bt
+   ```
+
+   - mengganti username
+   - mengganti password
+   - mengganti port
+   - mengganti security entrance
+   - mematikan panel SSL
+
+saya mengambil tema dari
+```
+https://themewagon.com/theme-category/landing-website/
+```
+
+# langkah-langkah meng-onlinekan web
+
+- membeli domain
+- konekkan ke cloudflare
+- tunnel dengan zerotrust

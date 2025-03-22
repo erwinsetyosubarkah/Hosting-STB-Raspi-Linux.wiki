@@ -44,6 +44,9 @@ sumber : https://github.com/ophub/amlogic-s9xxx-armbian/releases/tag/Armbian_jam
 | s905l3a | E900V22C/D | [Download Firmware](https://github.com/ophub/amlogic-s9xxx-armbian/releases/download/Armbian_jammy_save_2024.11/Armbian_24.11.0_amlogic_s905l3a_jammy_6.1.114_server_2024.11.01.img.gz) |
 
 acces melalui ssh
+
 ip adrress linux
+
 usename : root
+
 password: 1234

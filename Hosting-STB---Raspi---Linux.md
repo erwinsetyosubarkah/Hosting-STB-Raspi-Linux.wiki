@@ -1,4 +1,4 @@
-Untuk mendevelopment sebuah hosting di Linux pada dasarnya kita memerlukan 3 item utama yang biasanya dikenal dengan *LNMP ( Linux Nginx MySql Php )* atau *LAMP ( Linux Apache MySql Php )*
+``Untuk mendevelopment sebuah hosting di Linux pada dasarnya kita memerlukan 3 item utama yang biasanya dikenal dengan *LNMP ( Linux Nginx MySql Php )* atau *LAMP ( Linux Apache MySql Php )*
 
 dasarnya itu adalah componen Webserver dan database dan sistem managemnet basis data
 

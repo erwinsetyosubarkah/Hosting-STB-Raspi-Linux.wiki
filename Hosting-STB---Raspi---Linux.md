@@ -9,3 +9,23 @@ dasarnya itu adalah componen Webserver dan database dan sistem managemnet basis 
 semua memiliki versi tertentu yang dapat disesuaikan dengan project yang dibangun
 
 Eksperiment kali ini saya ingin membuat sebuah website dengan hosting saya taruh di STB HG680P.  dan websitenya dapat diakses oleh semua orang secara public. tanpa kita harus memiliki IP Publik
+
+Alat dan Bahan
+
+- STB ( [[klik disini](https://s.shopee.co.id/5fZauLmIgz)](https://s.shopee.co.id/5fZauLmIgz) )
+- SD CARD ( [[klik disini](https://s.shopee.co.id/1LQbkKm4B7)](https://s.shopee.co.id/1LQbkKm4B7) )
+- CARD READER ( [klik disini](https://github.com/balena-io/etcher/releases/download/v1.19.25/balenaEtcher-1.19.25.Setup.exe) )
+- Rufus / Balena Etcher ( [[klik disini](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html)](https://github.com/balena-io/etcher/releases/download/v1.19.25/balenaEtcher-1.19.25.Setup.exe) )
+- putty ( [klik disini](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) )
+
+## Jika Menggunakan STB
+
+silahkan pastikan STB Anda sudah di root dan bisa menjalankan os linux / openwrt
+
+apabila tidak anda dapat beli disini ( klik disini )
+
+- Download Linux Untuk STB / board yang anda pakai bisa perhatikan tabel berikut ini. saya sudah mencoba beberapa versi linux namun saya lebih cenderung cocok menggunakan ubuntu 22.04 . paket-paket di aapanel berjalan dengan sempurna
+
+sumber : https://github.com/ophub/amlogic-s9xxx-armbian/releases/tag/Armbian_jammy_save_2025.01
+
+[[LIST LINUX](https://www.notion.so/18b98d523a698067bf42dc7b7c98d33e?pvs=21)](https://www.notion.so/18b98d523a698067bf42dc7b7c98d33e?pvs=21)

@@ -28,9 +28,7 @@ apabila tidak anda dapat beli disini ( klik disini )
 
 sumber : https://github.com/ophub/amlogic-s9xxx-armbian/releases/tag/Armbian_jammy_save_2025.01
 
-|Arsitektur|Board/Hardware|Link|
-
-| First Header  | Second Header |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| Arsitektur | Board/Hardware | Link  |
+| ------------- | ------------- | ------------- |
+| Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  | Content Cell  |

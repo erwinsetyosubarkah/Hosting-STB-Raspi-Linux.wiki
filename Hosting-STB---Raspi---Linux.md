@@ -33,6 +33,10 @@ sumber : https://github.com/ophub/amlogic-s9xxx-armbian/releases/tag/Armbian_jam
 | a311d  | Khadas-VIM3  | [Download Firmware](https://github.com/ophub/amlogic-s9xxx-armbian/releases/download/Armbian_jammy_save_2024.11/Armbian_24.11.0_amlogic_a311d_jammy_6.1.114_server_2024.11.01.img.gz)  |
 | s922x  | Beelink-GT-King, Beelink-GT-King-Pro, Ugoos-AM6-Plus, ODROID-N2  | [Download Firmware](https://github.com/ophub/amlogic-s9xxx-armbian/releases/download/Armbian_jammy_save_2024.11/Armbian_24.11.0_amlogic_s922x-ct2000_jammy_6.1.114_server_2024.11.01.img.gz)  |
 | s905x3  | X96-Max+, HK1-Box, H96-Max-X3, Ugoos-X3, TX3, X96-Air, A95XF3-Air  | [Download Firmware](https://github.com/ophub/amlogic-s9xxx-armbian/releases/download/Armbian_jammy_save_2024.11/Armbian_24.11.0_amlogic_s905x3-x88-pro-x3_jammy_6.1.114_server_2024.11.01.img.gz)  |
+| s905x2  | X96Max-4G, X96Max-2G, MECOOL-KM3-4G  | [Content Cell](https://github.com/ophub/amlogic-s9xxx-armbian/releases/download/Armbian_jammy_save_2024.11/Armbian_24.11.0_amlogic_s905x2_jammy_6.1.114_server_2024.11.01.img.gz)  |
+| s912  | H96-Pro-Plus, Tanix-TX92, VORKE-Z6-Plus, Mecool-M8S-PRO-L, Octopus-Planet  | [Content Cell](https://github.com/ophub/amlogic-s9xxx-armbian/releases/download/Armbian_jammy_save_2024.11/Armbian_24.11.0_amlogic_s912-m8s-pro_jammy_6.1.114_server_2024.11.01.img.gz)  |
+| Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  | Content Cell  |

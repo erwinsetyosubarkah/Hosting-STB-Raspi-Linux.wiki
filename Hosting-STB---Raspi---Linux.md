@@ -50,3 +50,6 @@ ip adrress linux
 usename : root
 
 password: 1234
+
+
+- lakukan update pada repository linux untuk memastikan apakah internet mengalir ke server kita

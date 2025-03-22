@@ -33,10 +33,10 @@ sumber : https://github.com/ophub/amlogic-s9xxx-armbian/releases/tag/Armbian_jam
 | a311d  | Khadas-VIM3  | [Download Firmware](https://github.com/ophub/amlogic-s9xxx-armbian/releases/download/Armbian_jammy_save_2024.11/Armbian_24.11.0_amlogic_a311d_jammy_6.1.114_server_2024.11.01.img.gz)  |
 | s922x  | Beelink-GT-King, Beelink-GT-King-Pro, Ugoos-AM6-Plus, ODROID-N2  | [Download Firmware](https://github.com/ophub/amlogic-s9xxx-armbian/releases/download/Armbian_jammy_save_2024.11/Armbian_24.11.0_amlogic_s922x-ct2000_jammy_6.1.114_server_2024.11.01.img.gz)  |
 | s905x3  | X96-Max+, HK1-Box, H96-Max-X3, Ugoos-X3, TX3, X96-Air, A95XF3-Air  | [Download Firmware](https://github.com/ophub/amlogic-s9xxx-armbian/releases/download/Armbian_jammy_save_2024.11/Armbian_24.11.0_amlogic_s905x3-x88-pro-x3_jammy_6.1.114_server_2024.11.01.img.gz)  |
-| s905x2  | X96Max-4G, X96Max-2G, MECOOL-KM3-4G  | [Content Cell](https://github.com/ophub/amlogic-s9xxx-armbian/releases/download/Armbian_jammy_save_2024.11/Armbian_24.11.0_amlogic_s905x2_jammy_6.1.114_server_2024.11.01.img.gz)  |
-| s912  | H96-Pro-Plus, Tanix-TX92, VORKE-Z6-Plus, Mecool-M8S-PRO-L, Octopus-Planet  | [Content Cell](https://github.com/ophub/amlogic-s9xxx-armbian/releases/download/Armbian_jammy_save_2024.11/Armbian_24.11.0_amlogic_s912-m8s-pro_jammy_6.1.114_server_2024.11.01.img.gz)  |
-| Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  |
+| s905x2  | X96Max-4G, X96Max-2G, MECOOL-KM3-4G  | [Download Firmware](https://github.com/ophub/amlogic-s9xxx-armbian/releases/download/Armbian_jammy_save_2024.11/Armbian_24.11.0_amlogic_s905x2_jammy_6.1.114_server_2024.11.01.img.gz)  |
+| s912  | H96-Pro-Plus, Tanix-TX92, VORKE-Z6-Plus, Mecool-M8S-PRO-L, Octopus-Planet  | [Download Firmware](https://github.com/ophub/amlogic-s9xxx-armbian/releases/download/Armbian_jammy_save_2024.11/Armbian_24.11.0_amlogic_s912-m8s-pro_jammy_6.1.114_server_2024.11.01.img.gz)  |
+| s905d | MECOOL-KI-Pro, Phicomm-N1 | [Download Firmware](https://github.com/ophub/amlogic-s9xxx-armbian/releases/download/Armbian_jammy_save_2024.11/Armbian_24.11.0_amlogic_s905d_jammy_6.1.114_server_2024.11.01.img.gz)  |
+| s905x | HG680P, B860H | [Download Firmware](https://github.com/ophub/amlogic-s9xxx-armbian/releases/download/Armbian_jammy_save_2025.01/Armbian_25.02.0_amlogic_s905x-b860h_jammy_6.1.124_server_2025.01.18.img.gz) |
+| s905w | X96-Mini, TX3-Mini | [Download Firmware](https://github.com/ophub/amlogic-s9xxx-armbian/releases/download/Armbian_jammy_save_2024.11/Armbian_24.11.0_amlogic_s905w_jammy_6.1.114_server_2024.11.01.img.gz) |
+| s905 | Beelink-Mini-MX-2G, MXQ-PRO+4K | [Download Firmware](https://github.com/ophub/amlogic-s9xxx-armbian/releases/download/Armbian_jammy_save_2025.01/Armbian_25.02.0_amlogic_s905_jammy_6.6.74_server_2025.01.31.img.gz) |
+| s905l3a | E900V22C/D | [Download Firmware](https://github.com/ophub/amlogic-s9xxx-armbian/releases/download/Armbian_jammy_save_2024.11/Armbian_24.11.0_amlogic_s905l3a_jammy_6.1.114_server_2024.11.01.img.gz) |

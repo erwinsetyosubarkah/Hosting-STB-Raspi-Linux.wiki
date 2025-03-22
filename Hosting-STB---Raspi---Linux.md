@@ -12,11 +12,11 @@ Eksperiment kali ini saya ingin membuat sebuah website dengan hosting saya taruh
 
 Alat dan Bahan
 
-- STB ( [[klik disini](https://s.shopee.co.id/5fZauLmIgz)](https://s.shopee.co.id/5fZauLmIgz) )
-- SD CARD ( [[klik disini](https://s.shopee.co.id/1LQbkKm4B7)](https://s.shopee.co.id/1LQbkKm4B7) )
-- CARD READER ( [klik disini](https://github.com/balena-io/etcher/releases/download/v1.19.25/balenaEtcher-1.19.25.Setup.exe) )
-- Rufus / Balena Etcher ( [[klik disini](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html)](https://github.com/balena-io/etcher/releases/download/v1.19.25/balenaEtcher-1.19.25.Setup.exe) )
-- putty ( [klik disini](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) )
+- STB ([klik disini](https://s.shopee.co.id/5fZauLmIgz))
+- SD CARD ([klik disini](https://s.shopee.co.id/1LQbkKm4B7))
+- CARD READER ([klik disini](https://github.com/balena-io/etcher/releases/download/v1.19.25/balenaEtcher-1.19.25.Setup.exe))
+- Rufus / Balena Etcher ([klik disini](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html))
+- putty ([klik disini](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html))
 
 ## Jika Menggunakan STB
 
